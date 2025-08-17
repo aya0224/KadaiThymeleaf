@@ -1,19 +1,19 @@
 <!DOCType html>
-<hmtl xmlns:th="http://www.thymeleaf.org">
+<html xmlns:th="http://www.thymeleaf.org">
 <head>
-    <mta charset="UTF-8">
+    <meta charset="UTF-8">
     <title>Tutorial of Thymeleaf</title>
 </head>
 <body>
     <h1>Thymeleaf課題</h1>
     <h2>出力画面</h2>
-    <p>入力された値は「th:text="${val}"｣です。</p><!--valはなにか？リンクさせる-->
-    <!--><form method="post" action="/comfirm"><-->
+    <p>入力された値は「<p th:text="${val}"></p>｣です。</p><!--valはなにか？リンクさせる-->
+
     <a th:href="@{/input(previous=${val})}">入力画面へ戻る</a></p>
 
         <!--<input>タグのname属性は、フォームで送信するデータに名前を付けるための属性でした-->
 
-        <button type="submit">送信</button>
+
 
 </body>
-</hmtl>
+</html>
